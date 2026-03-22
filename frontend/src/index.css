@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #14221c;
+  background:
+    radial-gradient(circle at top left, rgba(78, 183, 141, 0.18), transparent 35%),
+    radial-gradient(circle at top right, rgba(239, 230, 216, 0.8), transparent 25%),
+    linear-gradient(180deg, #f7f6f2 0%, #eef6f1 100%);
+  font-family: "Manrope", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: #14221c;
+  background:
+    radial-gradient(circle at top left, rgba(78, 183, 141, 0.18), transparent 35%),
+    radial-gradient(circle at top right, rgba(239, 230, 216, 0.8), transparent 25%),
+    linear-gradient(180deg, #f7f6f2 0%, #eef6f1 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass-panel {
+  @apply border border-white/60 bg-white/75 backdrop-blur-xl shadow-panel;
+}

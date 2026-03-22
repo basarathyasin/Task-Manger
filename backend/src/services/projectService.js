@@ -1,5 +1,3 @@
-import Project from "../models/Project.js";
-
 export const buildProjectQuery = (user) => {
   if (user.role === "admin") {
     return {};
@@ -11,9 +9,3 @@ export const buildProjectQuery = (user) => {
 
   return { members: user._id };
 };
-
-export const getPopulatedProjectQuery = () =>
-  Project.find()
-    .populate("createdBy", "name email role")
-    .populate("manager", "name email role")
-    .populate("members", "name email role");

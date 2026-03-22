@@ -1,4 +1,3 @@
-import Project from "../models/Project.js";
 import Task from "../models/Task.js";
 import User from "../models/User.js";
 import { buildTaskQuery, ensureManagerProjectAccess } from "../services/taskService.js";
